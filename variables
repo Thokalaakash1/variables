@@ -1,0 +1,97 @@
+Python 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+#variaables
+a=2
+b=4
+print(a+b)
+6
+print(7+9)
+16
+a=5
+print(a)
+5
+x=10
+print(x)
+10
+z=30
+print(Z)
+Traceback (most recent call last):
+  File "<pyshell#10>", line 1, in <module>
+    print(Z)
+NameError: name 'Z' is not defined. Did you mean: 'z'?
+print(z)
+30
+3=6
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+a123=100
+print(a123)
+100
+5a=100
+SyntaxError: invalid decimal literal
+name="pooja"
+print(name)
+pooja
+print("name")
+name
+city="vij"
+print(city)
+vij
+@=7
+SyntaxError: invalid syntax
+_a=100
+print(_a)
+100
+_=9
+print(_)
+9
+if=80
+SyntaxError: invalid syntax
+a=4,a=9
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+a=5:b=6
+SyntaxError: invalid syntax
+a=5;b=6
+print(a+b)
+11
+a,b=6,7
+print(a,b)
+6 7
+print(a+b)
+13
+first name="pooja"
+SyntaxError: invalid syntax
+first_name="pooja"
+print(first_name)
+pooja
+>>> firstname="pooja"
+>>> print(firstname)
+pooja
+>>> fnmae="pooja"
+>>> lname="ch"
+>>> print(fname+lname)
+Traceback (most recent call last):
+  File "<pyshell#41>", line 1, in <module>
+    print(fname+lname)
+NameError: name 'fname' is not defined. Did you mean: 'name'?
+>>> print(fnmae+lname)
+poojach
+>>> print(fnmae+" "+lname)
+pooja ch
+>>> print(fnmae,lname)
+pooja ch
+>>> #case sensitive
+>>> age=10
+>>> print(age)
+10
+>>> Age=10
+>>> print(Age)
+10
+>>> AGE=10
+>>> print(AGE)
+10
+>>> del age
+>>> print(age)
+Traceback (most recent call last):
+  File "<pyshell#53>", line 1, in <module>
+    print(age)
+NameError: name 'age' is not defined. Did you mean: 'Age'?
